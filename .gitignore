@@ -1,0 +1,15 @@
+.env
+.env.local
+frontend/.env.local
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/data/chroma/
+backend/data/documents/
+backend/data/documents.json
+node_modules/
+frontend/.next/
+frontend/node_modules/
+*.log
+.DS_Store
